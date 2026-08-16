@@ -3,4 +3,4 @@ Peptidecompaniesreviewed.com is an independent directory dedicated to reviewing 
 
 [https://peptidecompaniesreviewed.com/](https://peptidecompaniesreviewed.com/)
 
-https://picresize.com/popup.html?images/rsz_screencapture-peptidecompaniesreviewed-com-20260723.png
+![[alt](https://picresize.com/popup.html?images/rsz_screencapture-peptidecompaniesreviewed-com-20260723.png)](https://picresize.com/popup.html?images/rsz_screencapture-peptidecompaniesreviewed-com-20260723.png)
